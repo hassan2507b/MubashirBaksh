@@ -1,0 +1,605 @@
+        <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafiz Mubashir | Graphic Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <style>
+        /* Aapki purani CSS yahan aayegi (Gallery styling) */
+            .gallery {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin-top: 20px;
+            }
+            .gallery img {
+                width: 200px; /* Size aap apni marzi se set kar sakte hain */
+                height: auto;
+                cursor: pointer;
+                transition: 0.3s;
+                border-radius: 5px;
+            }
+            .gallery img:hover {
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+
+            /* --- LIGHTBOX (MODAL) CSS --- */
+            .modal {
+                display: none; /* Shuru mein chhupa hua hoga */
+                position: fixed;
+                z-index: 9999;
+                padding-top: 50px;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, 0.9); /* Black background */
+            }
+
+            .modal-content {
+                margin: auto;
+                display: block;
+                max-width: 90%;
+                max-height: 85vh;
+                border: 4px solid white;
+                border-radius: 10px;
+                animation: zoom 0.3s; /* Khulne wala animation */
+            }
+
+            @keyframes zoom {
+                from {transform: scale(0.5)} 
+                to {transform: scale(1)}
+            }
+
+            .close {
+                position: absolute;
+                top: 15px;
+                right: 35px;
+                color: #f1f1f1;
+                font-size: 60px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+    </style>
+    <body>
+
+
+
+    <nav>
+    <h2 class="logo">
+        Baksh Graphics
+        <span>& Printing</span>
+    </h2>
+
+    <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#Ourpost">Our Post</a></li>
+        <li><a href="#Our Clients">Our Clients</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#Contact">Contact</a></li>
+    </ul>
+    </nav>
+
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+    <div class="hero-content">
+
+       
+        <h1>
+        Hello, <br>
+        I'm <span>Mubashir</span>
+        </h1>
+
+        <p>
+        ✔ Crafting visuals that speak louder than words.<br>
+        ✔ Turning ideas into powerful digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+        <a href="#" class="btnn">Hire Me</a>
+        <a href="#" class="btn-outline">View Work</a>
+        </div>
+
+    </div>
+
+    </section>
+
+
+
+    <section class="about" id="about">
+    <div class="about-container">
+
+        <!-- Image Section -->
+        <div class="about-img">
+        <img src="image/image.jfif" alt="Graphic Designer">
+        </div>
+
+        <!-- Text Section -->
+        <div class="about-text">
+        <h2>About Me</h2>
+        <h3>Professional Graphic Designer with 7 Years of Experience</h3>
+
+        <p>
+            I am a creative and passionate Graphic Designer with over <strong>7 years of professional experience</strong> 
+            in delivering high-quality visual designs for brands and businesses. 
+            My work focuses on creating unique, modern, and eye-catching designs that communicate your brand effectively.
+        </p>
+
+        <p>
+            I specialize in <strong>Logo Design, Banners, Social Media Graphics, Print Materials, Brand Identity,</strong>. 
+            I always aim to provide designs that not only look great but also align with your business goals.
+        </p>
+
+
+    </div>
+    </section>
+
+    <h1 class="gg" id="Ourpost">Our Post</h1>
+    <div class="container">
+    <div class="c">
+    <img src="image/post2.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post3.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post4.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post5.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post6.jpeg">
+    </div> 
+
+    <div class="c">
+    <img src="image/post7.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post8.jpeg">
+    </div>
+
+
+
+    <div class="c">
+    <img src="image/post20.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post10.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post11.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post12.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post13.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post14.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post15.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post16.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post17.jpeg">
+    </div>
+
+    <div class="c">
+    <img src="image/post18.jpeg">
+    </div>
+
+
+    <div class="c">
+    <img src="image/post19.jpeg">
+    </div>
+    </div>
+    <section id="all">
+
+
+
+
+    <!-- Services -->
+    <section id="Our Clients">
+        <h2 class="gg">Our Clients</h2>
+        <section class="clients">
+
+    <div class="client-box">
+    <img src="logos/solar.jfif" alt="client">
+    <div class="client-info">
+    <h2>SHAHRUKH SOLAR</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/SS.jpg.jpeg" alt="client">
+    <div class="client-info">
+    <h2>SS TRADERS</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/iqra.jpeg" alt="client">
+    <div class="client-info">
+    <h2>Iqra Rahimia School</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/CRUNCY BITE .jpg.jpeg" alt="client">
+    <div class="client-info">
+    <h2>CRUNCHY BITES</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/PF.jpg.jpeg" alt="client">
+    <div class="client-info">
+    <h2>PF SECONDARY SCHOOL</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/lala.jpeg" alt="client">
+    <div class="client-info">
+    <h2>LALA CAFE</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/amazing.png" alt="client">
+    <div class="client-info">
+    <h2>AMAZING SAFAR</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/ansari.jpeg" alt="client">
+    <div class="client-info">
+    <h2>ANSARI FIRE WORKS</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/rizawan.jpeg" alt="client">
+    <div class="client-info">
+    <h2>RIZWANA BAKERY</h2>
+
+    </div>
+    </div>
+
+    <div class="client-box">
+    <img src="logos/young.jpeg" alt="client">
+    <div class="client-info">
+    <h2>YOUNG MUSLIM FOOTBAL CLUB</h2>
+
+    </div>
+    </div>
+    <div class="client-box">
+    <img src="logos/SHAHDAB.jpg.jpeg" alt="client">
+    <div class="client-info">
+    <h2>Shahdab Public School</h2>
+
+    </div>
+    </div>
+
+    </section>
+    </section>
+
+    <br> <br><br>
+
+
+    <section id="gallery">
+    <h1  class="gg">Gallery</h1>
+
+
+    <div class="filters">
+
+    <button onclick="show('mehfil')">Mehfil Post</button>
+    <button onclick="show('fastfood')">Fast Food Design</button>
+    <button onclick="show('logo')">Logo Design</button>
+    <button onclick="show('pamphlet')">Pamphlet Design</button>
+    <button onclick="show('card')">Business Card Design</button>
+    <button onclick="show('certificate')">Certificate Design</button>
+
+    </div>
+
+
+    <!-- Sections -->
+
+    <div id="mehfil" class="gallery"style="display:none;">
+    <img src="image/m1.jpeg">
+    <img src="image/m2.jpeg">
+    <img src="image/m3.jpeg">
+    <img src="image/m4.jpeg">
+    <img src="image/m5.jpeg">
+    <img src="image/m6.jpeg">
+    <img src="image/m7.jpeg">
+    <img src="image/m8.jpeg">
+    <img src="image/m9.jpeg">
+    <img src="image/m10.jpeg">
+
+    </div>
+
+    <div id="fastfood" class="gallery"style="display:none;">
+    <img src="image/f1.jpeg">
+    <img src="image/f2.jpeg">
+    <img src="image/f3.jpeg">
+    <img src="image/f4.jpeg">
+    <img src="image/f5.jpeg">
+    <img src="image/f6.jpeg">
+    <img src="image/f1.jpeg">
+    <img src="image/f7.jpeg">
+    <img src="image/f8.jpeg">
+    <img src="image/f9.jpeg">
+    <img src="image/f10.jpeg">
+
+    </div>
+
+    <div id="logo" class="gallery"style="display:none;">
+    <img src="image/LOGO 01.jpg.jpeg">
+    <img src="image/LOGO 02.jpg (1).jpeg">
+    <img src="image/LOGO 3.jpg.jpeg">
+    <img src="image/LOGO 4.jpg.jpeg">
+    <img src="image/LOGO 5.jpg.jpeg">
+    <img src="image/LOGO 06.jpg.jpeg">
+    <img src="image/LOGO 7.jpg.jpeg">
+    <img src="image/LOGO 8.jpg.jpeg">
+    <img src="image/LOGO 9.jpg.jpeg">
+    <img src="image/LOGO 10.jpg.jpeg">
+
+    </div>
+
+    <div id="pamphlet" class="gallery"style="display:none;">
+    <img src="image/p1.jpeg">
+    <img src="image/p2.jpeg">
+    <img src="image/p3.jpeg">
+    <img src="image/p4.jpeg">
+    <img src="image/p5.jpeg">
+    <img src="image/p6.jpeg">
+    <img src="image/p7.jpeg">
+    <img src="image/p9.jpeg">
+    <img src="image/p10.jpeg">
+
+    </div>
+
+    <div id="card" class="gallery"style="display:none;">
+    <img src="image/c1.jpeg">
+    <img src="image/c3.jpeg">
+    <img src="image/c4 (1).jpeg">
+    <img src="image/c5.jpeg">
+    <img src="image/c6.jpeg">
+    <img src="image/c7.jpeg">
+    <img src="image/c8.jpeg">
+    <img src="image/c9.jpeg">
+    <img src="image/c10.jpeg">
+    <img src="image/c11.jpeg">
+    <img src="image/c12.jpeg">
+    <img src="image/c13.jpeg">
+    <img src="image/c14.jpeg">
+    </div>
+
+    <div id="certificate" class="gallery"style="display:none;">
+    <img src="image/h1.jpeg">
+    <img src="image/h2.jpeg">
+
+    <img src="image/h4.jpeg">
+    <img src="image/h5.jpeg">
+    <img src="image/h6.jpeg">
+    <img src="image/h7.jpeg">
+    <img src="image/h8.jpeg">
+    <img src="image/h9.jpeg">
+    <img src="image/h10.jpeg">
+    </div>
+
+    </section>
+    <div id="imageModal" class="modal" onclick="this.style.display='none'">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="fullImage">
+    </div>
+    <section class="social" id="Contact">
+    <h2 class="gg">Connect With Us</h2>
+
+    <div class="social-container">
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/Baksh Graphics" target="_blank" class="card facebook">
+        <i class="fab fa-facebook-f"></i>
+        <p>Facebook</p>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/bakshgraphics" target="_blank" class="card instagram">
+        <i class="fab fa-instagram"></i>
+        <p>Instagram</p>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/923368053803" target="_blank" class="card whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        <p>WhatsApp</p>
+        </a>
+    
+
+
+        <!-- Gmail -->
+    <a href="mailto:bakshgraphic@gmail.com" class="card gmail">
+    <i class="fas fa-envelope"></i>
+    <p>Gmail</p>
+    </a>
+
+    </div>
+    </section>
+
+
+    </section>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- About -->
+            <div class="footer-box">
+                <h3>About Me</h3>
+                <p>
+    With over 7 years of experience in graphic design, I help businesses and brands build a strong visual identity. I specialize in modern and clean designs including logos, social media creatives, posters, and marketing materials. I believe that good design is a powerful tool that connects brands with people.</p>
+                <p><strong>Experience:</strong> 7+ Years</p>
+            </div>
+            <!-- Social -->
+            <div class="footer-box">
+                <h3>Connect With Me</h3>
+                <div class="footer-social">
+                    <a href="https://wa.me/923001234567" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:bakshgraphic@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="https://instagram.bakshgraphics" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com/Baksh Graphics & Printing" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            © 2026 Hafiz Mubashir | All Rights Reserved
+        </div>
+
+        <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#gallery">Work</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </div>
+
+    </footer>
+    <script>
+    // 1. Scroll Top Button Logic
+    const scrollBtn = document.querySelector(".scroll-top");
+
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+            scrollBtn.classList.add("show");
+        } else {
+            scrollBtn.classList.remove("show");
+        }
+    });
+
+    if (scrollBtn) {
+        scrollBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
+
+    // 2. Filter Gallery Logic (Fixing the Show Function)
+    function show(id) {
+        // Sab galleries ko pehle hide karein
+        const allGalleries = document.querySelectorAll('.gallery');
+        allGalleries.forEach(div => {
+            div.style.display = 'none';
+        });
+        
+        // Jo button click hua uski gallery dikhayein
+        const targetGallery = document.getElementById(id);
+        if (targetGallery) {
+            targetGallery.style.display = 'flex';
+        }
+    }
+
+    // 3. Image Lightbox (Bari karne wala logic)
+    const modal = document.getElementById("imageModal");
+    const fullImg = document.getElementById("fullImage");
+
+    document.addEventListener('click', function (e) {
+        // Check agar click gallery ki image par hua hai
+        if (e.target.tagName === 'IMG' && e.target.closest('.gallery')) {
+            modal.style.display = "block";
+            fullImg.src = e.target.src;
+        }
+    });
+
+    // Modal band karne ke liye (Jab "X" ya background par click ho)
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    // 4. Page Loader Logic (Agar aapne loader rakha hai)
+    window.addEventListener('load', () => {
+        const loader = document.getElementById('loader');
+        if (loader) {
+            setTimeout(() => {
+                loader.classList.add('hidden');
+            }, 2500);
+        }
+        // Default: Pehli gallery (Mehfil) dikhane ke liye
+        show('mehfil');
+    });
+    // Burger Menu Toggle Logic
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        
+        // Icon change from Bars to X
+        const icon = menuToggle.querySelector('i');
+        if (navLinks.classList.contains('active')) {
+            icon.classList.replace('fa-bars', 'fa-times');
+        } else {
+            icon.classList.replace('fa-times', 'fa-bars');
+        }
+    });
+
+    // Close menu when a link is clicked (Mobile)
+    document.querySelectorAll('.nav-links li a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            menuToggle.querySelector('i').classList.replace('fa-times', 'fa-bars');
+        });
+    });
+    </script>
+    </body>
+    </html>
